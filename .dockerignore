@@ -1,0 +1,6 @@
+.git
+.github
+*.md
+deploy.sh
+docker-compose.yml
+.env
